@@ -26,4 +26,4 @@ issued (height 1633513) and redeemed by the merchant (height 1633515);
 replay and double-redeem rejected.
 
 **Repository:** https://github.com/triyani/stampbook
-**Demo video:** (fill after recording; script in DEMO.md)
+**Demo video:** https://youtu.be/cgtvpdz75kk
