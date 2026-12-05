@@ -25,5 +25,5 @@ Package: gno.land/r/g1fep7q0v3czjvtl06gucffjaztyy7mgsfay0ttx/stampbook
 issued (height 1633513) and redeemed by the merchant (height 1633515);
 replay and double-redeem rejected.
 
-**Repository:** (fill after public repo is published)
+**Repository:** https://github.com/triyani/stampbook
 **Demo video:** (fill after recording; script in DEMO.md)
